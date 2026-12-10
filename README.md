@@ -4,9 +4,11 @@ Data analyst in Nairobi, Kenya. I clean messy logistics and shipping data and tu
 
 I am open to data analyst roles and freelance projects.
 
-## Featured project
+## Featured projects
 
 [Customer entity resolution for cargo manifests](https://github.com/orebovictor-creator/manifest-entity-resolution): a Python engine that reduces 172,469 customer-name spellings to 33,018 standard customers (81% fewer). On a synthetic benchmark anyone can reproduce, it scores F1 0.99 against 0.68 for plain fuzzy matching. 91 tests and CI.
+
+[Port cargo analysis in SQL](https://github.com/orebovictor-creator/port-cargo-sql-analysis): a messy cargo manifest cleaned and ten operating and commercial questions answered with CTEs and window functions, on made-up sample data.
 
 ## Tools
 
