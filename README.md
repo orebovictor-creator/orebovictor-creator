@@ -10,6 +10,8 @@ I am open to data analyst roles and freelance projects.
 
 [Port cargo analysis in SQL](https://github.com/orebovictor-creator/port-cargo-sql-analysis): a messy cargo manifest cleaned and ten operating and commercial questions answered with CTEs and window functions, on made-up sample data.
 
+[Sales performance dashboard in Excel](https://drive.google.com/file/d/1mVn_-py7QqYGj4guph5fCIFlPkDdLl43/view): 2025 sales against target and last year with quarter and region filters, built with SUMIFS formulas and charts, on made-up sample data.
+
 ## Tools
 
 - Python: pandas, NumPy, statsmodels
